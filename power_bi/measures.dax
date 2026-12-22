@@ -1,0 +1,32 @@
+Transactions = COUNTROWS('FraudData')
+
+Fraud Transactions =
+CALCULATE(
+    [Transactions],
+    'FraudData'[isFraud] = 1
+)
+
+Legitimate Transactions =
+CALCULATE(
+    [Transactions],
+    'FraudData'[isFraud] = 0
+)
+
+Fraud Rate =
+DIVIDE([Fraud Transactions], [Transactions], 0)
+
+Fraud Share of Labelled Transactions =
+DIVIDE([Fraud Transactions], [Transactions], 0)
+
+Average Transaction Amount =
+AVERAGE('FraudData'[TransactionAmt])
+
+Median Transaction Amount =
+MEDIAN('FraudData'[TransactionAmt])
+
+Identity Coverage =
+DIVIDE(
+    CALCULATE(COUNTROWS('FraudData'), NOT(ISBLANK('FraudData'[DeviceType]))),
+    [Transactions],
+    0
+)

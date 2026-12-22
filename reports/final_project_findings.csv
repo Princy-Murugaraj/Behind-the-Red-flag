@@ -1,0 +1,8 @@
+Area,Key Finding
+Product Category,Product C had the highest fraud rate at 11.69%.
+Card Network,Discover had the highest observed fraud rate at 7.73%.
+Card Type,Credit transactions had a higher fraud rate than debit.
+Device Type,Mobile transactions had a higher fraud rate than desktop.
+Missing Information,Missing addr1 corresponded to an 11.78% fraud rate.
+Product + Card Combination,Product C + credit had a 16.92% fraud rate.
+Machine Learning,Random Forest achieved 67.82% recall and 0.2274 PR-AUC.
